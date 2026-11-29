@@ -25,7 +25,7 @@ public static class GameFlow
     // Game Start 버튼: 처음이면 스토리, 아니면 바로 레벨 선택
     public static void StartGame()
     {
-        SceneManager.LoadScene(HasSeenPrologue ? StageSelectScene : PrologueScene);
+        SceneManager.LoadScene(HasSeenPrologue ? StageSelectScene : PrologueScene); 
     }
 
     // Story 버튼: 항상 스토리
