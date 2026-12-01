@@ -46,6 +46,8 @@ public static class GameFlow
 
     // 지금까지 클리어한 가장 높은 스테이지 번호 (0이면 아직 없음)
     public static int ClearedStage => PlayerPrefs.GetInt(ClearedStageKey, 0);
+    // 스테이지1 진행도 저장
+    private const string Stage1MaxProgressKey = "Stage1_MaxProgress";
 
     // 스테이지 선택창에 보여줄 스테이지 개수
     public static int UnlockedStageCount
@@ -67,11 +69,15 @@ public static class GameFlow
     public static void SelectStage(int stage)
     {
         SelectedStage = stage;
-
-        // TODO: 도감 팝업(수민님 담당)이 완성되면,
-        //       여기서 바로 시작하지 말고 도감 팝업을 띄운 뒤
-        //       팝업의 "게임 시작" 버튼에서 StartSelectedStage()를 호출하도록 바꾸기
-        StartSelectedStage();
+        // 추후 도감도 스테이지별로 다를 것 같아서 if로 나눠두긴 했습니다.
+        if (stage == 1){
+            CollectionPopupManager manager = Object.FindFirstObjectByType<CollectionPopupManager>();
+            manager.OpenPopup();
+        }
+        else{
+            StartSelectedStage();
+        }
+    
     }
 
     public static void StartSelectedStage()
@@ -88,6 +94,59 @@ public static class GameFlow
             PlayerPrefs.SetInt(ClearedStageKey, stage);
             PlayerPrefs.Save();
         }
+    }
+
+    //최대 진행도 저장
+    public static void UpdateMaxProgress(float progress)
+    {
+        float maxProgress = PlayerPrefs.GetFloat(Stage1MaxProgressKey, 0f);
+
+        if (progress > maxProgress)
+        {
+            PlayerPrefs.SetFloat(Stage1MaxProgressKey, progress);
+            PlayerPrefs.Save();
+        }
+    }
+
+    public static void SaveCollectedFish(string fishName)
+    {
+        string key = "Stage1_Fish_" + fishName;
+        // 이미 획득한 적이 없다면 저장
+        if (PlayerPrefs.GetInt(key, 0) == 0)
+        {
+            PlayerPrefs.SetInt(key, 1);
+            PlayerPrefs.Save();
+        }
+    }
+
+    // 물고기 및 아이템 획득 여부 확인
+    public static bool HasCollectedFish(string fishName)
+    {
+        string key = "Stage1_Fish_" + fishName;
+        return PlayerPrefs.GetInt(key, 0) == 1;
+    }
+
+    
+
+    // ───────────── 설정 ─────────────
+    // 볼륨 저장
+    public static void SaveVolume(float bgm, float sound)
+    {
+        PlayerPrefs.SetFloat("BGMVolume", bgm);
+        PlayerPrefs.SetFloat("SoundVolume", sound);
+        PlayerPrefs.Save();
+    }
+
+    // BGM 볼륨 불러오기
+    public static float LoadBGMVolume()
+    {
+        return PlayerPrefs.GetFloat("BGMVolume", 1f);
+    }
+
+    // 효과음 볼륨 불러오기
+    public static float LoadSoundVolume()
+    {
+        return PlayerPrefs.GetFloat("SoundVolume", 1f);
     }
 
 #if UNITY_EDITOR
