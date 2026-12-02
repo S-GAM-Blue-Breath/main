@@ -103,6 +103,8 @@ public class Fish : MonoBehaviour
 
     Debug.Log($"{fishName} 획득!");
 
+    GameFlow.SaveCollectedFish(fishName);
+
     FishPickupPopup popup = FindFirstObjectByType<FishPickupPopup>();
     SpriteRenderer fishRenderer = GetComponentInChildren<SpriteRenderer>();
 
