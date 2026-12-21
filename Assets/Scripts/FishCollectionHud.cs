@@ -1,4 +1,6 @@
 using System;
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,6 +15,8 @@ public class FishCollectionHud : MonoBehaviour
     }
 
     [SerializeField] private FishSlot[] slots;
+    [SerializeField] private FishSlot[] gameOverSlots;
+
 
     public void RevealFish(string fishName)
     {
@@ -28,7 +32,19 @@ public class FishCollectionHud : MonoBehaviour
                 slot.slotImage.sprite = slot.collectedSprite;
             }
 
-            return;
+            break;
+        }
+        foreach (FishSlot slot in gameOverSlots)
+        {
+            if (slot.fishName != fishName)
+            {
+                continue;
+            }
+            if (slot.slotImage.sprite != slot.collectedSprite)
+            {
+                slot.slotImage.sprite = slot.collectedSprite;
+            }
+            break;
         }
     }
 }

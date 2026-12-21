@@ -115,7 +115,6 @@ public class Fish : MonoBehaviour
 
     FishCollectionHud collectionHud = FindFirstObjectByType<FishCollectionHud>();
     collectionHud?.RevealFish(fishName);
-
     Destroy(gameObject);
 }
 }
