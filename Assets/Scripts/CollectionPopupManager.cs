@@ -22,6 +22,8 @@ public class CollectionPopupManager : MonoBehaviour
     }
     [SerializeField]
     private CollectionSlot[] collectionSlots;
+    [SerializeField] private TMP_Text FishCountText;
+    [SerializeField] private TMP_Text HiddenCountText;
 
     private void Start()
     {
@@ -63,17 +65,36 @@ public class CollectionPopupManager : MonoBehaviour
             ProgressTextRect.parent.InverseTransformPoint(worldPosition);
 
         ProgressTextRect.localPosition = new Vector3(
-            localPosition.x,
-            localPosition.y + 50f, 0f
+            localPosition.x + 10f,
+            localPosition.y + 60f, 0f
         );
     }
 
     private void LoadCollection()
     {
+        int collectedFish = 0;
+        int collectedHidden = 0;
+        int index = 0;
+
         foreach (CollectionSlot slot in collectionSlots)
         {
             bool collected = GameFlow.HasCollectedFish(slot.fishName);
             slot.fishImage.gameObject.SetActive(collected);
+
+            if (collected)
+            {
+                if (index < 3)
+                {
+                    collectedFish++;
+                }
+                else
+                {
+                    collectedHidden++;
+                }
+            }
+            index++;
         }
+        FishCountText.text = $"({collectedFish}/3)";
+        HiddenCountText.text = $"({collectedHidden}/1)";
     }
 }
