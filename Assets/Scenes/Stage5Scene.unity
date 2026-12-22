@@ -6890,7 +6890,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "1. \uCCAB\uBC88\uC9F8 \uC228\n0-100m"
+  m_text: "5. \uB9C8\uC9C0\uB9C9 \uC228\n1000-2000m"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 67b157867ab17b441b4aeddf075c10e5, type: 2}
   m_sharedMaterial: {fileID: 5519439693743867168, guid: 67b157867ab17b441b4aeddf075c10e5, type: 2}
@@ -14847,6 +14847,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d749839bd2745dc438228e66729a720d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageEnd
+  stageNumber: 5
   background: {fileID: 1049432095}
   ProgressSlider: {fileID: 1946501235}
   player: {fileID: 1780468849}
