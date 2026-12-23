@@ -19,6 +19,14 @@ public class PrologueManager : MonoBehaviour
         public string[] images;
     }
 
+    [System.Serializable]
+    private class PortraitOverride
+    {
+        public string imageName;              // 예: pro01_hero_schoolbag
+        public float scale = 1f;              // 기본 크기에 곱할 배율
+        public Vector2 positionOffset;        // 기본 위치에서 옮길 양
+    }
+
     [Header("대본 (CSV UTF-8로 저장한 파일)")]
     [SerializeField] private TextAsset dialogueCsv;     // Dialogue_table.csv
     [SerializeField] private TextAsset charactersCsv;   // Characters.csv
@@ -44,6 +52,11 @@ public class PrologueManager : MonoBehaviour
     [SerializeField] private float fadeDuration = 0.8f;
     [SerializeField] private Color missingBackgroundColor = new Color(0.55f, 0.8f, 0.9f); // 배경 미완성일 때 임시 색
 
+    [Header("그림별 크기·위치 예외 (목록에 없는 그림은 씬 기본값)")]
+    [SerializeField] private PortraitOverride[] portraitOverrides;
+
+    private Vector2 leftDefaultSize, leftDefaultPos, rightDefaultSize, rightDefaultPos;
+
     private readonly List<DialogueLine> lines = new();
     private readonly Dictionary<string, string> speakerNames = new();
 
@@ -55,6 +68,13 @@ public class PrologueManager : MonoBehaviour
 
     private void Start()
     {
+        RectTransform left = portraitLeft.rectTransform;
+        RectTransform right = portraitRight.rectTransform;
+        leftDefaultSize = left.sizeDelta;
+        leftDefaultPos = left.anchoredPosition;
+        rightDefaultSize = right.sizeDelta;
+        rightDefaultPos = right.anchoredPosition;
+
         LoadCharacters();
         LoadDialogue();
 
@@ -182,6 +202,7 @@ public class PrologueManager : MonoBehaviour
                 Image target = name.Contains("_hero_") ? portraitRight : portraitLeft;
                 target.sprite = portrait;
                 target.preserveAspect = true;
+                ApplyPortraitLayout(target, name);
                 target.gameObject.SetActive(true);
                 continue;
             }
@@ -191,6 +212,30 @@ public class PrologueManager : MonoBehaviour
             background.sprite = null;
             background.color = missingBackgroundColor;
         }
+    }
+
+    // 예외 목록에 있으면 배율·위치 이동 적용, 없으면 씬 기본값으로 되돌림
+    private void ApplyPortraitLayout(Image target, string imageName)
+    {
+        bool isRight = target == portraitRight;
+        Vector2 size = isRight ? rightDefaultSize : leftDefaultSize;
+        Vector2 pos = isRight ? rightDefaultPos : leftDefaultPos;
+
+        if (portraitOverrides != null)
+        {
+            foreach (PortraitOverride o in portraitOverrides)
+            {
+                if (o != null && o.imageName == imageName)
+                {
+                    size *= o.scale;
+                    pos += o.positionOffset;
+                    break;
+                }
+            }
+        }
+
+        target.rectTransform.sizeDelta = size;
+        target.rectTransform.anchoredPosition = pos;
     }
 
     // ───────────── 이름표 ─────────────
