@@ -1196,6 +1196,10 @@ MonoBehaviour:
   charsPerSecond: 30
   fadeDuration: 0.8
   missingBackgroundColor: {r: 0.55, g: 0.8, b: 0.9, a: 1}
+  portraitOverrides:
+  - imageName: pro01_hero_schoolbag
+    scale: 1.4
+    positionOffset: {x: 0, y: -91}
 --- !u!4 &1532445462
 Transform:
   m_ObjectHideFlags: 0
