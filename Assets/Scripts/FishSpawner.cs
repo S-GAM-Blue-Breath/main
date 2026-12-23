@@ -13,6 +13,11 @@ public class FishSpawner : MonoBehaviour
         [Range(0, 100)] public int chance = 100;
         public bool placeOnMarker; //체크하면 마커 위치(돌 위)에 놓임
 
+        [Tooltip("체크하면 이 항목의 물고기는 아래 범위(월드 Y) 안에서만 위아래로 헤엄침. 끄면 기존 동작")]
+        public bool limitVertical;
+        public float minY;
+        public float maxY;
+
         [NonSerialized] public bool rolled; // 이미 확률 굴렸는지
     }
 
@@ -78,10 +83,13 @@ public class FishSpawner : MonoBehaviour
                 {
                     fish.StayInPlace();
                 }
+
+                ApplyVerticalRange(entry, item);
             }
             else
             {
-                Instantiate(entry.prefab, spawnPoint.position, Quaternion.identity);
+                GameObject spawned = Instantiate(entry.prefab, spawnPoint.position, Quaternion.identity);
+                ApplyVerticalRange(entry, spawned);
             }
 
             Debug.Log($"[{entry.memo}] 등장! (주사위 {roll} < {entry.chance})");
@@ -91,6 +99,20 @@ public class FishSpawner : MonoBehaviour
         else
         {
             Debug.Log($"[{entry.memo}] 등장 안 함 (주사위 {roll} ≥ {entry.chance})");
+        }
+    }
+
+    // 항목에 위아래 범위가 정해져 있으면 물고기에게 넘겨줌
+    private static void ApplyVerticalRange(SpawnEntry entry, GameObject spawned)
+    {
+        if (!entry.limitVertical || spawned == null)
+        {
+            return;
+        }
+
+        if (spawned.TryGetComponent(out Fish fish))
+        {
+            fish.SetVerticalRange(entry.minY, entry.maxY);
         }
     }
 }

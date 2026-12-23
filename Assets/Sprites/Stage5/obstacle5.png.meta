@@ -1,43 +1,58 @@
 fileFormatVersion: 2
-guid: 18f207176f01ee34097abf6cff6f207f
+guid: e2b9de38dc0e4dc488e0ce13f00d9871
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3714696455923398117
-    second: obstacle5_0
+      213: -5466666276374026305
+    second: obstacle5 1_0
   - first:
-      213: -961042262788432872
-    second: obstacle5_1
+      213: -7253028973099630312
+    second: obstacle5 1_1
   - first:
-      213: 2188721627114912217
-    second: obstacle5_2
+      213: 2390429174528399497
+    second: obstacle5 1_2
   - first:
-      213: -2267945870120084496
-    second: obstacle5_3
+      213: -1746188618032154386
+    second: obstacle5 1_3
   - first:
-      213: 8721288777335008649
-    second: obstacle5_4
+      213: 5490516624213618461
+    second: obstacle5 1_4
   - first:
-      213: -8445941509450414204
-    second: obstacle5_5
+      213: -4650380355111345005
+    second: obstacle5 1_5
   - first:
-      213: -3615279524879986243
-    second: obstacle5_6
+      213: -2640988822284390101
+    second: obstacle5 1_6
   - first:
-      213: -4964313126261442945
-    second: obstacle5_7
+      213: 2044263543524920699
+    second: obstacle5 1_7
   - first:
-      213: -5062037414782800152
-    second: obstacle5_8
+      213: 2605373308594402033
+    second: obstacle5 1_8
   - first:
-      213: -4181266766138725078
-    second: obstacle5_9
+      213: -7783907200703563303
+    second: obstacle5 1_9
   - first:
-      213: 7673221007188208583
-    second: obstacle5_10
+      213: 2594098210458652516
+    second: obstacle5 1_10
   - first:
-      213: -6844461935851327175
-    second: obstacle5_11
+      213: -3499213406640412907
+    second: obstacle5 1_11
+  - first:
+      213: 5486937263666776062
+    second: obstacle5 1_12
+  - first:
+      213: -1822257348062794530
+    second: obstacle5 1_13
+  - first:
+      213: -6394693362108545881
+    second: obstacle5 1_14
+  - first:
+      213: 3181134196539739320
+    second: obstacle5 1_15
+  - first:
+      213: -3263888794741547387
+    second: obstacle5 1_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -79,7 +94,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -159,13 +174,35 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: obstacle5_0
+      name: obstacle5 1_0
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 171
+        x: 0
+        y: 736
+        width: 5684
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb76e1b3cff7224b0800000000000000
+      internalID: -5466666276374026305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_1
+      rect:
+        serializedVersion: 2
+        x: 6647
+        y: 0
         width: 517
-        height: 768
+        height: 767
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +211,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e577bfceb04d8330800000000000000
-      internalID: 3714696455923398117
+      spriteID: 811c7c0c390185b90800000000000000
+      internalID: -7253028973099630312
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_1
+      name: obstacle5 1_2
       rect:
         serializedVersion: 2
-        x: 2231
-        y: 170
+        x: 7723
+        y: 0
         width: 1346
-        height: 783
+        height: 782
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,84 +233,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 81c9b506721b9a2f0800000000000000
-      internalID: -961042262788432872
+      spriteID: 988de705ba28c2120800000000000000
+      internalID: 2390429174528399497
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_2
+      name: obstacle5 1_3
       rect:
         serializedVersion: 2
-        x: 5171
-        y: 795
-        width: 453
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9d9366839b6ef5e10800000000000000
-      internalID: 2188721627114912217
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: obstacle5_3
-      rect:
-        serializedVersion: 2
-        x: 5935
-        y: 753
-        width: 825
-        height: 217
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0fb9da94f33a680e0800000000000000
-      internalID: -2267945870120084496
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: obstacle5_4
-      rect:
-        serializedVersion: 2
-        x: 255
-        y: 171
-        width: 390
-        height: 534
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 98d67a48fed380970800000000000000
-      internalID: 8721288777335008649
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: obstacle5_5
-      rect:
-        serializedVersion: 2
-        x: 737
-        y: 180
+        x: 6263
+        y: 63
         width: 233
         height: 561
       alignment: 0
@@ -284,20 +255,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4874b7712fcf9ca80800000000000000
-      internalID: -8445941509450414204
+      spriteID: ee8fc5f14ba44c7e0800000000000000
+      internalID: -1746188618032154386
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_6
+      name: obstacle5 1_4
       rect:
         serializedVersion: 2
-        x: 1764
-        y: 171
+        x: 7367
+        y: 0
         width: 341
-        height: 583
+        height: 582
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -306,20 +277,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db119cb3d62f3ddc0800000000000000
-      internalID: -3615279524879986243
+      spriteID: d1f21ab97cb323c40800000000000000
+      internalID: 5490516624213618461
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_7
+      name: obstacle5 1_5
       rect:
         serializedVersion: 2
-        x: 3773
-        y: 170
+        x: 9762
+        y: 0
         width: 505
-        height: 607
+        height: 606
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -328,20 +299,152 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f76b06383873b1bb0800000000000000
-      internalID: -4964313126261442945
+      spriteID: 394222fa4b7867fb0800000000000000
+      internalID: -4650380355111345005
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_8
+      name: obstacle5 1_6
       rect:
         serializedVersion: 2
-        x: 4413
-        y: 170
+        x: 11569
+        y: 540
+        width: 453
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2136ff98a2595bd0800000000000000
+      internalID: -2640988822284390101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_7
+      rect:
+        serializedVersion: 2
+        x: 13729
+        y: 475
+        width: 629
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d8513acdeae5c10800000000000000
+      internalID: 2044263543524920699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 5676
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2bd066835282420800000000000000
+      internalID: 2605373308594402033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_9
+      rect:
+        serializedVersion: 2
+        x: 2305
+        y: 260
+        width: 602
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9757154a10af390800000000000000
+      internalID: -7783907200703563303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_10
+      rect:
+        serializedVersion: 2
+        x: 4643
+        y: 331
+        width: 609
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f4dda0496100420800000000000000
+      internalID: 2594098210458652516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_11
+      rect:
+        serializedVersion: 2
+        x: 5858
+        y: 0
+        width: 390
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517e9ef32fb407fc0800000000000000
+      internalID: -3499213406640412907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_12
+      rect:
+        serializedVersion: 2
+        x: 10316
+        y: 0
         width: 455
-        height: 527
+        height: 526
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -350,18 +453,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ee62248ac700c9b0800000000000000
-      internalID: -5062037414782800152
+      spriteID: ef746b9ce54852c40800000000000000
+      internalID: 5486937263666776062
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_9
+      name: obstacle5 1_13
       rect:
         serializedVersion: 2
-        x: 5108
-        y: 162
+        x: 11411
+        y: 39
         width: 691
         height: 219
       alignment: 0
@@ -372,18 +475,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a2da72d870829f5c0800000000000000
-      internalID: -4181266766138725078
+      spriteID: edc2f5fb89a06b6e0800000000000000
+      internalID: -1822257348062794530
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_10
+      name: obstacle5 1_14
       rect:
         serializedVersion: 2
-        x: 5963
-        y: 174
+        x: 12131
+        y: 38
         width: 1285
         height: 225
       alignment: 0
@@ -394,18 +497,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7cba4800ad1cc7a60800000000000000
-      internalID: 7673221007188208583
+      spriteID: 7a4c8f7844c7147a0800000000000000
+      internalID: -6394693362108545881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: obstacle5_11
+      name: obstacle5 1_15
       rect:
         serializedVersion: 2
-        x: 7472
-        y: 186
+        x: 13891
+        y: 33
         width: 858
         height: 273
       alignment: 0
@@ -416,8 +519,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 93136e202269301a0800000000000000
-      internalID: -6844461935851327175
+      spriteID: 8bc499782b8a52c20800000000000000
+      internalID: 3181134196539739320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_16
+      rect:
+        serializedVersion: 2
+        x: 15869
+        y: 0
+        width: 3331
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e5d0b1f6654b2d0800000000000000
+      internalID: -3263888794741547387
       vertices: []
       indices: 
       edges: []
@@ -426,7 +551,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -436,18 +561,23 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      obstacle5_0: 3714696455923398117
-      obstacle5_1: -961042262788432872
-      obstacle5_10: 7673221007188208583
-      obstacle5_11: -6844461935851327175
-      obstacle5_2: 2188721627114912217
-      obstacle5_3: -2267945870120084496
-      obstacle5_4: 8721288777335008649
-      obstacle5_5: -8445941509450414204
-      obstacle5_6: -3615279524879986243
-      obstacle5_7: -4964313126261442945
-      obstacle5_8: -5062037414782800152
-      obstacle5_9: -4181266766138725078
+      obstacle5 1_0: -5466666276374026305
+      obstacle5 1_1: -7253028973099630312
+      obstacle5 1_10: 2594098210458652516
+      obstacle5 1_11: -3499213406640412907
+      obstacle5 1_12: 5486937263666776062
+      obstacle5 1_13: -1822257348062794530
+      obstacle5 1_14: -6394693362108545881
+      obstacle5 1_15: 3181134196539739320
+      obstacle5 1_16: -3263888794741547387
+      obstacle5 1_2: 2390429174528399497
+      obstacle5 1_3: -1746188618032154386
+      obstacle5 1_4: 5490516624213618461
+      obstacle5 1_5: -4650380355111345005
+      obstacle5 1_6: -2640988822284390101
+      obstacle5 1_7: 2044263543524920699
+      obstacle5 1_8: 2605373308594402033
+      obstacle5 1_9: -7783907200703563303
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

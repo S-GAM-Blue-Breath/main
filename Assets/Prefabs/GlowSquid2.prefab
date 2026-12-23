@@ -114,6 +114,8 @@ MonoBehaviour:
   changeInterval: 1.5
   hoverHeight: 0.1
   hoverSpeed: 2
+  stayInPlaceSwimSpeed: 1
+  swimStartMargin: 1
 --- !u!61 &-5625021041056666142
 BoxCollider2D:
   m_ObjectHideFlags: 0

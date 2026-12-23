@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6e656166f2efcb3419621044d81a0632
+guid: b9326838574d5e9409173327dc08da96
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6162648278648592788
-    second: bback5_0
+      213: -6330418525480352833
+    second: bback5 (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: bback5_0
+      name: bback5 (1)_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 499958455ff168550800000000000000
-      internalID: 6162648278648592788
+      spriteID: fb3013d14e5d528a0800000000000000
+      internalID: -6330418525480352833
       vertices: []
       indices: 
       edges: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bback5_0: 6162648278648592788
+      bback5 (1)_0: -6330418525480352833
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -21,8 +21,27 @@ public class Fish : MonoBehaviour
     [SerializeField] private float hoverHeight = 0.1f;  // 위아래로 움직이는 폭
     [SerializeField] private float hoverSpeed = 2f;     // 움직이는 속도
 
+    [Tooltip("제자리 모드에서 지형 기준으로 왼쪽(주인공 쪽)으로 헤엄치는 속도. 0이면 제자리에 떠 있음")]
+    [SerializeField, Min(0f)] private float stayInPlaceSwimSpeed = 0f;
+    [Tooltip("화면 오른쪽 끝에서 이만큼 더 오른쪽에 왔을 때부터 헤엄치기 시작")]
+    [SerializeField, Min(0f)] private float swimStartMargin = 1f;
+
     private Vector3 hoverBase;
     private float hoverPhase;
+    private bool isSwimming = false;
+
+    // 마커별 위아래 범위 (월드 Y). FishSpawner가 넘겨줄 때만 사용, 안 넘기면 기존 동작 그대로
+    private bool hasVerticalRange = false;
+    private float rangeMinY;
+    private float rangeMaxY;
+
+    public void SetVerticalRange(float min, float max)
+    {
+        hasVerticalRange = true;
+        rangeMinY = Mathf.Min(min, max);
+        rangeMaxY = Mathf.Max(min, max);
+        ChooseTargetHeight();
+    }
 
     public void StayInPlace()
     {
@@ -40,6 +59,44 @@ public class Fish : MonoBehaviour
     {
         if (stayInPlace)
         {
+            // 화면 가까이 왔을 때부터 주인공 쪽으로 헤엄침 (속도 0이면 기존처럼 제자리)
+            if (stayInPlaceSwimSpeed > 0f)
+            {
+                if (!isSwimming)
+                {
+                    Camera cam = Camera.main;
+                    if (cam != null)
+                    {
+                        float cameraRight = cam.transform.position.x + cam.orthographicSize * cam.aspect;
+                        isSwimming = transform.position.x <= cameraRight + swimStartMargin;
+                    }
+                }
+
+                if (isSwimming)
+                {
+                    hoverBase.x -= stayInPlaceSwimSpeed * Time.deltaTime;
+                }
+            }
+
+            // 범위를 받았으면 그 안에서 일정 시간마다 높이를 바꿔 위아래로 헤엄침
+            if (hasVerticalRange)
+            {
+                timer += Time.deltaTime;
+                if (timer >= changeInterval)
+                {
+                    ChooseTargetHeight();
+                }
+
+                Transform parent = transform.parent;
+                float localTargetY = targetY;
+                if (parent != null && !Mathf.Approximately(parent.lossyScale.y, 0f))
+                {
+                    localTargetY = (targetY - parent.position.y) / parent.lossyScale.y;
+                }
+
+                hoverBase.y = Mathf.MoveTowards(hoverBase.y, localTargetY, verticalSpeed * Time.deltaTime);
+            }
+
             float offset = Mathf.Sin(Time.time * hoverSpeed + hoverPhase) * hoverHeight;
             transform.localPosition = hoverBase + Vector3.up * offset;
 
@@ -81,7 +138,9 @@ public class Fish : MonoBehaviour
 
     private void ChooseTargetHeight()
     {
-        targetY = Random.Range(minY, maxY);
+        targetY = hasVerticalRange
+            ? Random.Range(rangeMinY, rangeMaxY)
+            : Random.Range(minY, maxY);
         timer = 0f;
     }
 
