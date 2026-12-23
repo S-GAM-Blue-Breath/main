@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: e2b9de38dc0e4dc488e0ce13f00d9871
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5466666276374026305
+    second: obstacle5 1_0
+  - first:
+      213: -7253028973099630312
+    second: obstacle5 1_1
+  - first:
+      213: 2390429174528399497
+    second: obstacle5 1_2
+  - first:
+      213: -1746188618032154386
+    second: obstacle5 1_3
+  - first:
+      213: 5490516624213618461
+    second: obstacle5 1_4
+  - first:
+      213: -4650380355111345005
+    second: obstacle5 1_5
+  - first:
+      213: -2640988822284390101
+    second: obstacle5 1_6
+  - first:
+      213: 2044263543524920699
+    second: obstacle5 1_7
+  - first:
+      213: 2605373308594402033
+    second: obstacle5 1_8
+  - first:
+      213: -7783907200703563303
+    second: obstacle5 1_9
+  - first:
+      213: 2594098210458652516
+    second: obstacle5 1_10
+  - first:
+      213: -3499213406640412907
+    second: obstacle5 1_11
+  - first:
+      213: 5486937263666776062
+    second: obstacle5 1_12
+  - first:
+      213: -1822257348062794530
+    second: obstacle5 1_13
+  - first:
+      213: -6394693362108545881
+    second: obstacle5 1_14
+  - first:
+      213: 3181134196539739320
+    second: obstacle5 1_15
+  - first:
+      213: -3263888794741547387
+    second: obstacle5 1_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: obstacle5 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 5684
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb76e1b3cff7224b0800000000000000
+      internalID: -5466666276374026305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_1
+      rect:
+        serializedVersion: 2
+        x: 6647
+        y: 0
+        width: 517
+        height: 767
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811c7c0c390185b90800000000000000
+      internalID: -7253028973099630312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_2
+      rect:
+        serializedVersion: 2
+        x: 7723
+        y: 0
+        width: 1346
+        height: 782
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988de705ba28c2120800000000000000
+      internalID: 2390429174528399497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_3
+      rect:
+        serializedVersion: 2
+        x: 6263
+        y: 63
+        width: 233
+        height: 561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8fc5f14ba44c7e0800000000000000
+      internalID: -1746188618032154386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_4
+      rect:
+        serializedVersion: 2
+        x: 7367
+        y: 0
+        width: 341
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f21ab97cb323c40800000000000000
+      internalID: 5490516624213618461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_5
+      rect:
+        serializedVersion: 2
+        x: 9762
+        y: 0
+        width: 505
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394222fa4b7867fb0800000000000000
+      internalID: -4650380355111345005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_6
+      rect:
+        serializedVersion: 2
+        x: 11569
+        y: 540
+        width: 453
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2136ff98a2595bd0800000000000000
+      internalID: -2640988822284390101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_7
+      rect:
+        serializedVersion: 2
+        x: 13729
+        y: 475
+        width: 629
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d8513acdeae5c10800000000000000
+      internalID: 2044263543524920699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 5676
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2bd066835282420800000000000000
+      internalID: 2605373308594402033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_9
+      rect:
+        serializedVersion: 2
+        x: 2305
+        y: 260
+        width: 602
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9757154a10af390800000000000000
+      internalID: -7783907200703563303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_10
+      rect:
+        serializedVersion: 2
+        x: 4643
+        y: 331
+        width: 609
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f4dda0496100420800000000000000
+      internalID: 2594098210458652516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_11
+      rect:
+        serializedVersion: 2
+        x: 5858
+        y: 0
+        width: 390
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517e9ef32fb407fc0800000000000000
+      internalID: -3499213406640412907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_12
+      rect:
+        serializedVersion: 2
+        x: 10316
+        y: 0
+        width: 455
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef746b9ce54852c40800000000000000
+      internalID: 5486937263666776062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_13
+      rect:
+        serializedVersion: 2
+        x: 11411
+        y: 39
+        width: 691
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc2f5fb89a06b6e0800000000000000
+      internalID: -1822257348062794530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_14
+      rect:
+        serializedVersion: 2
+        x: 12131
+        y: 38
+        width: 1285
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c8f7844c7147a0800000000000000
+      internalID: -6394693362108545881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_15
+      rect:
+        serializedVersion: 2
+        x: 13891
+        y: 33
+        width: 858
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc499782b8a52c20800000000000000
+      internalID: 3181134196539739320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: obstacle5 1_16
+      rect:
+        serializedVersion: 2
+        x: 15869
+        y: 0
+        width: 3331
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e5d0b1f6654b2d0800000000000000
+      internalID: -3263888794741547387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      obstacle5 1_0: -5466666276374026305
+      obstacle5 1_1: -7253028973099630312
+      obstacle5 1_10: 2594098210458652516
+      obstacle5 1_11: -3499213406640412907
+      obstacle5 1_12: 5486937263666776062
+      obstacle5 1_13: -1822257348062794530
+      obstacle5 1_14: -6394693362108545881
+      obstacle5 1_15: 3181134196539739320
+      obstacle5 1_16: -3263888794741547387
+      obstacle5 1_2: 2390429174528399497
+      obstacle5 1_3: -1746188618032154386
+      obstacle5 1_4: 5490516624213618461
+      obstacle5 1_5: -4650380355111345005
+      obstacle5 1_6: -2640988822284390101
+      obstacle5 1_7: 2044263543524920699
+      obstacle5 1_8: 2605373308594402033
+      obstacle5 1_9: -7783907200703563303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

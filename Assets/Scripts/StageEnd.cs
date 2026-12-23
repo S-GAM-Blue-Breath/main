@@ -6,6 +6,10 @@ using UnityEngine.SceneManagement;
 
 public class StageEnd : MonoBehaviour
 {
+    [Header("이 씬의 스테이지 번호 (진행도·물고기·클리어 기록에 사용)")]
+    [SerializeField]
+    private int stageNumber = 1;
+
     [SerializeField]
     private Background background;
 
@@ -37,8 +41,14 @@ public class StageEnd : MonoBehaviour
     private BoxCollider2D wallCollider;
     private Collider2D playerCollider;
 
+    private void Awake()
+    {
+        // 물고기 획득 기록 등이 이 씬의 스테이지 번호를 쓰도록 알려줌
+        GameFlow.CurrentStage = stageNumber;
+    }
+
     private void Start()
-    {   
+    {
         wallCollider = GetComponent<BoxCollider2D>();
         playerCollider = player.GetComponent<BoxCollider2D>();
         startDistance = wallCollider.bounds.min.x - playerCollider.bounds.max.x;
@@ -70,7 +80,7 @@ public class StageEnd : MonoBehaviour
         float progress = 1f - (remainingDistance / startDistance);
         ProgressSlider.value = Mathf.Clamp01(progress);
 
-        GameFlow.UpdateMaxProgress(ProgressSlider.value);
+        GameFlow.UpdateMaxProgress(ProgressSlider.value, stageNumber);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -82,7 +92,8 @@ public class StageEnd : MonoBehaviour
         }
 
         ProgressSlider.value = 1f;
-        GameFlow.UpdateMaxProgress(1f);
+        GameFlow.UpdateMaxProgress(1f, stageNumber);
+        GameFlow.MarkStageCleared(stageNumber);
 
         // 게임 오버 패널 표시 디자인 추가 된 경우 활성화
         EndGame();

@@ -8,6 +8,7 @@ public static class GameFlow
     public const string PrologueScene = "PrologueScene";
     public const string StageSelectScene = "StageSelectScene";
     public const string GameScene = "gameScene";
+    public const string Stage5Scene = "Stage5Scene";
 
     public const int TotalStages = 5;
 
@@ -46,8 +47,12 @@ public static class GameFlow
 
     // 지금까지 클리어한 가장 높은 스테이지 번호 (0이면 아직 없음)
     public static int ClearedStage => PlayerPrefs.GetInt(ClearedStageKey, 0);
-    // 스테이지1 진행도 저장
-    private const string Stage1MaxProgressKey = "Stage1_MaxProgress";
+    // 스테이지별 저장 키 (예: "Stage1_MaxProgress", "Stage5_Fish_덤보문어")
+    private static string MaxProgressKey(int stage) => $"Stage{stage}_MaxProgress";
+    private static string FishKey(int stage, string fishName) => $"Stage{stage}_Fish_{fishName}";
+
+    // 지금 플레이 중인 씬의 스테이지 번호 (게임 씬의 StageEnd가 시작할 때 설정)
+    public static int CurrentStage { get; set; } = 1;
 
     // 스테이지 선택창에 보여줄 스테이지 개수
     public static int UnlockedStageCount
@@ -82,8 +87,8 @@ public static class GameFlow
 
     public static void StartSelectedStage()
     {
-        // 지금은 Stage 1 게임 씬만 있어서 모든 스테이지가 같은 씬으로 감
-        SceneManager.LoadScene(GameScene);
+        // 스테이지 5는 전용 씬, 나머지는 아직 기존 게임 씬 사용
+        SceneManager.LoadScene(SelectedStage == 5 ? Stage5Scene : GameScene);
     }
 
     // 진행도 100% 달성 시 게임 씬에서 호출 (예: GameFlow.MarkStageCleared(1))
@@ -96,21 +101,23 @@ public static class GameFlow
         }
     }
 
-    //최대 진행도 저장
-    public static void UpdateMaxProgress(float progress)
+    //최대 진행도 저장 (stage를 안 넘기면 스테이지 1)
+    public static void UpdateMaxProgress(float progress, int stage = 1)
     {
-        float maxProgress = PlayerPrefs.GetFloat(Stage1MaxProgressKey, 0f);
+        string key = MaxProgressKey(stage);
+        float maxProgress = PlayerPrefs.GetFloat(key, 0f);
 
         if (progress > maxProgress)
         {
-            PlayerPrefs.SetFloat(Stage1MaxProgressKey, progress);
+            PlayerPrefs.SetFloat(key, progress);
             PlayerPrefs.Save();
         }
     }
 
-    public static void SaveCollectedFish(string fishName)
+    // stage를 안 넘기면 스테이지 1
+    public static void SaveCollectedFish(string fishName, int stage = 1)
     {
-        string key = "Stage1_Fish_" + fishName;
+        string key = FishKey(stage, fishName);
         // 이미 획득한 적이 없다면 저장
         if (PlayerPrefs.GetInt(key, 0) == 0)
         {
@@ -120,9 +127,9 @@ public static class GameFlow
     }
 
     // 물고기 및 아이템 획득 여부 확인
-    public static bool HasCollectedFish(string fishName)
+    public static bool HasCollectedFish(string fishName, int stage = 1)
     {
-        string key = "Stage1_Fish_" + fishName;
+        string key = FishKey(stage, fishName);
         return PlayerPrefs.GetInt(key, 0) == 1;
     }
 
